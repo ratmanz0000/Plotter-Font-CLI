@@ -1,5 +1,7 @@
 # Plotter Font CLI
 
+[![GPL-3.0-only](https://img.shields.io/badge/license-GPL--3.0--only-blue)](LICENSE)
+
 Конвертер **TTF / OTF → LFF, GFont, SVG Font** для перьевых плоттеров. Работает из терминала без запуска [P-Plotter](https://github.com/ratmanz0000/P-Plotter). Для растеризации используется PyQt6.
 
 ## Быстрый старт
@@ -35,3 +37,7 @@ cargo build --release --locked --manifest-path native/fontconv/Cargo.toml
 ```
 
 Последняя команда нужна только для ускорения на Rust. Задайте `P_PLOTTER_RUST_FONTCONV` равной абсолютному пути к собранной динамической библиотеке. По умолчанию работает Python. Для публикации конвертированных шрифтов проверьте условия их лицензий.
+
+## Лицензия
+
+Собственный код проекта распространяется по [GNU GPL версии 3](LICENSE) (GPL-3.0-only). Для сторонних компонентов сохраняются их лицензии и уведомления об авторских правах.
