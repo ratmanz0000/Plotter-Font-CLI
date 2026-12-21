@@ -1,0 +1,17 @@
+[package]
+name = "p-plotter-fontconv"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+centerline-trace = { git = "https://github.com/durable-oss/centerline-trace-rs.git", rev = "1c420eb2e0e9be50ba55edbb657124ad49a50ddc" }
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"
